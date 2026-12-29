@@ -3,6 +3,10 @@
 Digitale visitekaart van Funbedrukkingen (Peter Vondeling): **de bewerkversie, met editor**. De openbare kaart voor bezoekers staat in [`vb`](https://github.com/BBsSolutions-Hosting-FreemiumApps/vb) (dezelfde kaart, zonder editor).
 
 ## Zo werk je ermee (kort)
+
+![Preview](preview.png)
+
+
 1. Open de kaart en klik op het **tandwiel** (of zet `?edit=true` achter het adres). De editor gaat open: rechts op een computer, onderin op een telefoon.
 2. Pas alles aan in de tabbladen (Profiel, Aankondiging, Stijl, Contact, Tijden, Links, Socials, Werk, Bedrijf, Overig). Je ziet het meteen op de kaart.
 3. **Let op:** wat je in de editor opslaat, staat alleen in **deze browser** op dit apparaat. Bezoekers zien het niet.
